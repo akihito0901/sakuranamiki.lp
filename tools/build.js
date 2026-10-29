@@ -30,7 +30,7 @@ const CONF = {
     dir: 'dist',
     base: SRC_BASE,
     // Cloudflare Pages 専用のキャッシュ設定ファイル
-    extra: ['_headers', 'robots.txt', 'sitemap.xml'],
+    extra: ['_headers', '_redirects', 'robots.txt', 'sitemap.xml'],
   },
   xserver: {
     dir: 'dist-xserver',
